@@ -24,3 +24,12 @@ Install the Android build template and configure the Android SDK in Godot Editor
 
 ## License
 Prototype code: MIT. Replace placeholder geometry and materials with original assets before publishing.
+
+## Build APK using GitHub Actions
+
+1. Open the **Actions** tab in this repository.
+2. Select **Build Android APK** and tap **Run workflow** (or wait for a push to main).
+3. Open the completed workflow run.
+4. Under **Artifacts**, download **PawpertyMayhem-Android** and unzip it to get `PawpertyMayhem.apk`.
+
+The workflow uses a hosted Linux runner and Godot CI image. The APK is a debug build for testing, not a Play Store release. If the workflow fails, open the run's logs to see the export error.
